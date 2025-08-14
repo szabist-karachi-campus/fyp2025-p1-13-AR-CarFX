@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "820635930991",
+    "project_id": "carfx-app-4496d",
+    "storage_bucket": "carfx-app-4496d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820635930991:android:4b74e0fc5ad39c3528189a",
+        "android_client_info": {
+          "package_name": "com.example.carfx_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820635930991-hbt4pvat7dgj3rs3174i0bp8phrkadte.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.carfx_clean",
+            "certificate_hash": "3aa3a7f1a0da7ffdb09113ab5c07ad9a8e17ba80"
+          }
+        },
+        {
+          "client_id": "820635930991-jv2vj08tec7eqjv17o113n82eonqdemt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzLcdB7QrkGwleeI5acwpu_1nXukWW-y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820635930991-jv2vj08tec7eqjv17o113n82eonqdemt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

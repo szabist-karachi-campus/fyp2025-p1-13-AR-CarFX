@@ -1,0 +1,201 @@
+/* Reset and global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  background-color: #00142d;
+}
+
+
+/* Toolbar */
+.toolbar {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 10px 20px;
+  display: flex;
+  gap: 10px;
+  z-index: 1000;
+  border-radius: 0 0 10px 10px;
+}
+
+.toolbar button {
+  background-color: #0e4d92;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.toolbar button:hover {
+  background-color: #1565c0;
+}
+
+/* Color Bar */
+.color-bar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 12px 16px;
+  display: flex;
+  gap: 12px;
+  border-radius: 10px 10px 0 0;
+  z-index: 1000;
+}
+
+.color-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, border 0.3s ease;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.selected {
+  border: 3px solid #fff;
+}
+/* Sidebar container on the left */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 80px;
+  background-color: #0e4e9200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+  gap: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+
+
+/* Sidebar buttons */
+  .sidebar-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 10px;
+  user-select: none;
+  transition: color 0.3s ease;
+  writing-mode: horizontal-tb; /* ✅ make text horizontal again */
+  text-orientation: initial;
+}
+
+
+.sidebar-btn:hover,
+.sidebar-btn:focus {
+  color: #ffa500;
+  outline: none;
+}
+
+/* Options panel on right side */
+.options-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 100px;
+  background-color: #07244f00;
+  padding: 15px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+/* Dropdown container hidden by default */
+.options-dropdown {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  width: 35%;
+}
+
+/* Color buttons */
+.color-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, border 0.3s ease;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.selected {
+  border: 3px solid #fff;
+}
+
+/* Generic option buttons (rims, spoilers) */
+.option-btn {
+  background-color: #0e4e92;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 10px;
+  color: white;
+  font-size: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  min-width: 70px;
+  margin-bottom: 10px;
+  margin-left: -20px;
+}
+
+.option-btn:hover,
+.option-btn:focus {
+  background-color: #1565c0;
+  outline: none;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 480px) {
+  .sidebar {
+    width: 60px;
+    gap: 15px;
+  }
+  .sidebar-btn {
+    font-size: 12px;
+    padding: 8px 0;
+  }
+  .options-panel {
+    width: 110px;
+    padding: 10px 8px;
+  }
+  .option-btn {
+    font-size: 12px;
+    padding: 6px;
+  }
+}
+

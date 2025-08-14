@@ -1,0 +1,1 @@
+/mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/masks/sam/frame_01138.pkl

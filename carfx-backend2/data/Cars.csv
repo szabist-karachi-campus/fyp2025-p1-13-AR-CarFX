@@ -1,0 +1,5 @@
+modelName,brand,year,modelFilePath,pictureFilePath,format
+ Vantage,Aston Martin,2019,Aston_martin.glb,Aston_martin.jpg,glb
+M4 Comp,BMW,2021,BMW_M4.glb,BMW_M4.jpeg,glb
+Elantra,Hyundai,2022,Elantra.glb,Elantra.jpg,glb
+Ioniq,Hyundai,2024,ioniq.glb,ioniq.jpg,glb

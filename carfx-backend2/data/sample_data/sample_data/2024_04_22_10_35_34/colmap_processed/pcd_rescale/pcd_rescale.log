@@ -1,0 +1,12 @@
+[32mDiagnosis directory is set to /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/diagnosis, Running in diagnosis mode![0m
+[33mAutomatically set rescales to [1.09657705 1.09657705 1.09657705]![0m
+[33mfinal pcd bbox: [4.223571899914669, 1.7441724599415207, 1.6173327375906477][0m
+[32mVideo saved in /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/diagnosis/final_xys.mp4![0m
+[32mVideo saved in /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/diagnosis/final_pcd_clean.mp4![0m
+[32mWrite points3D.ply into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/sparse/0/points3D.ply, Number of points is 4922![0m
+[32mStart writing new data into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale ...[0m
+[32mWrite cameras.bin into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/sparse/0/cameras.bin[0m
+[32mWrite images.bin into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/sparse/0/images.bin[0m
+[32mLink images into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/images[0m
+[32mLink masks into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/masks/sam[0m
+[32mLink arkit into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_rescale/arkit[0m

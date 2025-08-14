@@ -1,0 +1,15 @@
+[32mDiagnosis directory is set to /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/diagnosis, Running in diagnosis mode![0m
+[32mStart find standard coordinates and corresponding transform ...[0m
+[33mflip since PCA has changed coordinates![0m
+[33mSomething wrong may happen, please check pcd via meshlab![0m
+[33mZ axis: use cam trans = 2, degree = 0![0m
+[32mFound transform![0m
+[32mStart adjusting camera extrinsics ...[0m
+[32mVideo saved in /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/diagnosis/final_pcd_standarized.mp4![0m
+[32mWrite points3D.ply into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/sparse/0/points3D.ply, Number of points is 4922![0m
+[32mStart writing new data into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard ...[0m
+[32mWrite cameras.bin into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/sparse/0/cameras.bin[0m
+[32mWrite images.bin into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/sparse/0/images.bin[0m
+[32mLink images into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/images[0m
+[32mLink masks into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/masks/sam[0m
+[32mLink arkit into /mnt/hdd/xiaobiaodu/CarSim/Standard100/2024_04_22_10_35_34/colmap_processed/pcd_standard/arkit[0m
