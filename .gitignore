@@ -1,0 +1,23 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.pub-cache/
+.packages
+.pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Big model files (don’t track these!)
+assets/models/
+*.fbx
+*.obj
+*.glb
+*.zip
+
