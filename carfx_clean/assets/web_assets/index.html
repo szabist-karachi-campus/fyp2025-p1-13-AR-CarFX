@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebView Test</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        text-align: center;
+        margin-top: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hello from HTML</h1>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const message = document.createElement("p");
+        message.textContent = "✅ JS is working!";
+        message.style.color = "green";
+        document.body.appendChild(message);
+        console.log("✅ Inline JS executed.");
+      });
+    </script>
+  </body>
+</html>
